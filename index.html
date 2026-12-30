@@ -1,1 +1,202 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/ImYashi.github.io/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/ImYashi.github.io/logo192.png"/><link rel="manifest" href="/ImYashi.github.io/manifest.json"/><title>React App</title><script defer="defer" src="/ImYashi.github.io/static/js/main.c30a89e0.js"></script><link href="/ImYashi.github.io/static/css/main.42931952.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yashi Saxena, Full Stack Engineer</title>
+  <meta name="description" content="Full stack engineer at Bharti Airtel, building the web apps and APIs behind its IoT business with React, Angular, TypeScript and Java.">
+  <meta name="theme-color" content="#0A3D2B">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script>
+    // Decide the layout before first paint. Without WebGL 2 the page stays a readable document.
+    (function () {
+      try {
+        if (document.createElement('canvas').getContext('webgl2')) document.documentElement.classList.add('train');
+      } catch (e) { /* leave it as a document */ }
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yashi Saxena",
+    "jobTitle": "Full Stack Engineer",
+    "worksFor": { "@type": "Organization", "name": "Bharti Airtel" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Vellore Institute of Technology, Bhopal" },
+    "email": "mailto:y.saxena2024@gmail.com",
+    "sameAs": ["https://www.linkedin.com/in/yashisaxena1234ys/", "https://github.com/Yashi-sCS"],
+    "knowsAbout": ["React", "Angular", "TypeScript", "Java", "REST APIs", "SQL", "OpenAI API", "AI-assisted development"]
+  }
+  </script>
+  <script type="module" crossorigin src="./assets/index-akfqt7c-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DjWqQ_Kn.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yashi Saxena, Full Stack Engineer">
+  <meta property="og:description" content="A portfolio told by a toy train in a snow globe village.">
+  <meta property="og:image" content="https://yashi-scs.github.io/ImYashi.github.io/share.jpg">
+  <meta property="og:url" content="https://yashi-scs.github.io/ImYashi.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="bar">
+    <a class="bar-name" href="#station"><span class="wide">Yashi</span><span class="narrow" aria-hidden="true">Y.</span> Saxena</a>
+    <nav aria-label="Page">
+      <a href="./Yashi_Saxena_Resume.pdf" download>Resume</a>
+      <button type="button" class="stops-button" popovertarget="stops-menu">Stops</button>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="stop" id="station">
+      <div class="pin"><div class="sign">
+        <div class="who">
+          <img class="photo" src="./yashi.webp" width="384" height="384" alt="Portrait of Yashi Saxena">
+          <div>
+            <h1>Yashi Saxena</h1>
+            <p class="role">Full Stack Engineer, Bharti Airtel</p>
+          </div>
+        </div>
+        <p>I build web apps and APIs for Airtel's ₹1,300+ crore IoT business. IoT SIM cards sit inside things like vehicle trackers, smart meters and card machines. This business has more than 100 million of them, for over 5,000 companies.</p>
+        <p>The next four stops show what I worked on there and what changed.</p>
+        <p class="buttons">
+          <a class="button primary" href="./Yashi_Saxena_Resume.pdf" download>Download resume</a>
+          <a class="button" href="mailto:y.saxena2024@gmail.com">Email me</a>
+        </p>
+      </div></div>
+    </section>
+
+    <section class="stop" id="sorting">
+      <div class="pin"><div class="sign">
+        <p class="eyebrow">At Airtel · Support operations</p>
+        <h2>Bulk service request triage</h2>
+        <p class="metric">Hours of work, now 30 minutes</p>
+        <p>When a customer raises a service request, someone has to check it and find the cause before anyone can fix it. That used to take 3 to 4 hours. I built a full-stack platform that triages requests in bulk, with interactive dashboards and root cause workflows on the backend.</p>
+        <h3>Safer account updates</h3>
+        <p>I also built a flow where a customer's account change is confirmed with a one-time password and raises its own ticket. Manual account work fell by 50%.</p>
+      </div></div>
+    </section>
+
+    <section class="stop" id="tower">
+      <div class="pin"><div class="sign">
+        <p class="eyebrow">At Airtel · Performance</p>
+        <h2>Faster APIs, quicker fixes</h2>
+        <p class="metric">35% lower API latency</p>
+        <p>Every screen waits on the APIs behind it. I traced requests from the frontend to the backend on our critical services, removed middleware that repeated work and improved how data was passed along.</p>
+        <ul>
+          <li><strong>40% fewer redundant API calls.</strong> I debounced and batched clickstream events and added structured tracking on the backend.</li>
+          <li><strong>40% faster production debugging.</strong> With Sentry and better Kibana logs, the cause of a server error is found much sooner.</li>
+        </ul>
+      </div></div>
+    </section>
+
+    <section class="stop" id="gate">
+      <div class="pin"><div class="sign">
+        <p class="eyebrow">At Airtel · Security</p>
+        <h2>Sign-in and access control</h2>
+        <p class="metric">30% fewer sign-in issues</p>
+        <p>Many kinds of users share the platform, and each one should see only what their role allows. I integrated Keycloak and OLM/LDAP, handled session management and set up detailed role-based access. Sign-in problems in production went down as a result.</p>
+        <p class="stack">Keycloak, OLM/LDAP, role-based access control</p>
+      </div></div>
+    </section>
+
+    <section class="stop" id="factory">
+      <div class="pin"><div class="sign">
+        <p class="eyebrow">At Airtel · Frontend</p>
+        <h2>Connectivity management platform</h2>
+        <p class="metric">40% faster operator onboarding</p>
+        <p>This kind of platform is the control room for IoT SIMs. I built a multi-tenant interface for it in React and TypeScript. Each operator's setup comes from backend configuration, so new operators get started sooner as the business grows into global markets.</p>
+        <ul>
+          <li><strong>25% smaller app, 30% faster loading.</strong> I split the frontend into React micro-frontends in a Lerna and Yarn monorepo, with lazy loading and code splitting.</li>
+        </ul>
+      </div></div>
+    </section>
+
+    <section class="stop" id="market">
+      <div class="pin"><div class="sign">
+        <p class="eyebrow">College projects · 2023</p>
+        <h2>Three apps I built</h2>
+        <h3>ExploreX, an AI travel planner</h3>
+        <p>Give it a city, your days and your interests. It uses the OpenAI API to write a day-by-day plan from real places, next to a live map of hotels, restaurants and sights.</p>
+        <p class="stack">React, OpenAI API, Places API, Google Maps API</p>
+        <h3>RenteX, a rental marketplace</h3>
+        <p>List products, browse them by category and pay securely online.</p>
+        <p class="stack">React, Strapi, Stripe</p>
+        <h3>Drawfinity, a drawing app</h3>
+        <p>An Android app with live canvas rendering, custom brushes, shapes and image export.</p>
+        <p class="stack">Flutter, Dart</p>
+      </div></div>
+    </section>
+
+    <section class="stop" id="school">
+      <div class="pin"><div class="sign">
+        <p class="eyebrow">Background</p>
+        <h2>Skills and education</h2>
+        <p>B.Tech in Computer Science and Engineering, Vellore Institute of Technology, Bhopal, 2024. GPA 8.32.</p>
+        <h3>How I work</h3>
+        <p>I use GitHub Copilot for code and unit tests, take part in code reviews and design discussions, and ship changes through our CI/CD pipeline.</p>
+        <dl>
+          <div><dt>Building with AI</dt><dd>OpenAI API, prompt design, grounding answers in live API data, GitHub Copilot</dd></div>
+          <div><dt>Languages and frameworks</dt><dd>Java, TypeScript, JavaScript, Python, SQL, React, Angular, HTML, CSS</dd></div>
+          <div><dt>Tools</dt><dd>Git, Postman, Sentry, Kibana</dd></div>
+          <div><dt>Familiar with</dt><dd>Docker, CI/CD, AWS</dd></div>
+          <div><dt>Certifications</dt><dd>AWS Certified Cloud Practitioner. Salesforce Developer, Smart Bridge Externship.</dd></div>
+        </dl>
+        <h3>Awards</h3>
+        <ul>
+          <li>Finalist, Smart India Hackathon 2022</li>
+          <li>Top 10 finalist, HBTU Mega Entrepreneurship Conclave</li>
+          <li>Winner, AdVITya'23 football competition</li>
+          <li>Core team, Google Developer Student Club and Dance Club</li>
+        </ul>
+      </div></div>
+    </section>
+
+    <section class="stop" id="home">
+      <div class="pin"><div class="sign">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's talk</h2>
+        <p>I like taking work that is slow, manual or unreliable and making it quick and dependable. If your team has a problem like that, I would like to hear about it.</p>
+        <p><a class="mail" href="mailto:y.saxena2024@gmail.com">y.saxena2024@gmail.com</a></p>
+        <p class="buttons">
+          <a class="button" href="https://www.linkedin.com/in/yashisaxena1234ys/">LinkedIn</a>
+          <a class="button" href="https://github.com/Yashi-sCS">GitHub</a>
+          <a class="button primary" href="./Yashi_Saxena_Resume.pdf" download>Download resume</a>
+        </p>
+      </div></div>
+    </section>
+  </main>
+
+  <nav class="route" aria-label="Stops">
+    <svg class="route-engine" viewBox="0 0 34 22" aria-hidden="true"><path fill="#D6201B" d="M4 3h10v5h12a4 4 0 0 1 4 4v4H4z"/><path fill="#1E2745" d="M21 2h6l-1 6h-4zM30 12l4 6h-6v-4z"/><path fill="#FFBE3D" d="M7 5h4v4H7z"/><path fill="#FFF0CF" d="M2.5 1h13v2.2h-13z"/><g fill="#1E2745" stroke="#FFF0CF" stroke-width="1.4"><circle cx="9" cy="17.5" r="3.6"/><circle cx="18" cy="18.2" r="2.9"/><circle cx="25.5" cy="18.2" r="2.9"/></g></svg>
+    <ol>
+      <li><a href="#station"><span>Intro</span></a></li>
+      <li><a href="#sorting"><span>Triage</span></a></li>
+      <li><a href="#tower"><span>APIs</span></a></li>
+      <li><a href="#gate"><span>Sign-in</span></a></li>
+      <li><a href="#factory"><span>Platform</span></a></li>
+      <li><a href="#market"><span>Projects</span></a></li>
+      <li><a href="#school"><span>Skills</span></a></li>
+      <li><a href="#home"><span>Contact</span></a></li>
+    </ol>
+    <button type="button" class="next"><span>Next stop</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6.5-6.5L12 19l6.5-6.5"/></svg></button>
+  </nav>
+
+  <div id="stops-menu" popover>
+    <nav aria-label="Stops menu">
+      <a href="#station">Introduction</a>
+      <a href="#sorting">Service request triage</a>
+      <a href="#tower">Faster APIs</a>
+      <a href="#gate">Sign-in and access</a>
+      <a href="#factory">Connectivity platform</a>
+      <a href="#market">College projects</a>
+      <a href="#school">Skills and education</a>
+      <a href="#home">Contact</a>
+    </nav>
+  </div>
+
+  <button type="button" class="cue">Scroll to start the train<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6.5-6.5L12 19l6.5-6.5"/></svg></button>
+  <div class="flurry" aria-hidden="true"></div>
+</body>
+</html>
